@@ -1,5 +1,4 @@
-# Bin-Cue-To-ISO-1.1
-# BIN-CUE to ISO 1.1 for Mac
+# Bin-Cue-To-ISO-1.1 for Mac
 
 BIN-CUE to ISO is a lightweight macOS utility designed to convert BIN/CUE disc images into ISO files using a simple graphical interface.
 
