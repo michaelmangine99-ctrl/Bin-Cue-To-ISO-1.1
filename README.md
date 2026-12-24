@@ -88,8 +88,6 @@ Some mixed-mode, multi-track and audio CD images cannot be fully represented in 
 
 Independent software developer and author.
 
-GitHub: https://github.com/mikya42/freeware
-
 ## Distribution
 
 BIN-CUE to ISO is distributed as freeware.
